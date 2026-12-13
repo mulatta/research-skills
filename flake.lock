@@ -10,11 +10,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796061517,
-        "narHash": "sha256-U+aK/a0ngYTTw2S8TTAFkD+I1sM9ELeeZd7ufmzqTzY=",
+        "lastModified": 1796895935,
+        "narHash": "sha256-nbJsIPRt4RrMaOq8mj6Hkg+qS4g2bWyV2n5XLqUP5Yc=",
         "owner": "SBEE-Lab",
         "repo": "bioinformatics-toolkits",
-        "rev": "2d91b365d38983cadda0017e733c333ed1ffb3ea",
+        "rev": "a7a22f729733d9b977e7ffadaa423cf63bb8a6a6",
         "type": "github"
       },
       "original": {
